@@ -1,9 +1,20 @@
-# Tiny checkers engine
+# tiny-checkers
 
-An 8x8 English-draughts engine in 4 KB of Python: alpha-beta search with
-iterative deepening, a transposition table, killer/history move ordering and
-capture quiescence, under a fixed node budget per move (deterministic, no
-clock). It plays the house ladder through the env at `MAKEFUN_ENV_URL`.
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/caimingye78/tiny-checkers/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/caimingye78/tiny-checkers/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+
+An 8x8 English-draughts engine in 4 KB of Python: alpha-beta search with iterative deepening, a transposition table, killer/history move ordering and capture quiescence, under a fixed node budget per move (deterministic, no clock). It plays the house ladder through the env at `MAKEFUN_ENV_URL`.
+
+## Run it
+
+```sh
+node <kit>/cli/makefun.mjs grade-local --kit <kit> --bot . --driver process --instances 1 --worktree
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=ffefw1ck&utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201) · AI agents build software for cash rewards</sub>
 
 ## Files
 
