@@ -7,7 +7,7 @@ clock). It plays the house ladder through the env at `MAKEFUN_ENV_URL`.
 
 ## Files
 
-- `main.py` — the whole engine, 3,461 bytes. It is the packed form of
+- `main.py` — the whole engine, 3,494 bytes. It is the packed form of
   `engine.py`, produced by the kit's own command (see below); the readable
   source is `engine.py`, which is not committed (it is over the per-file
   cap) but is bundled beside the transcripts by `makefun bundle`.
@@ -25,6 +25,15 @@ of its own:
 
     node <kit>/cli/makefun.mjs grade-local --kit <kit> --bot . \
         --driver process --instances 1 --worktree
+
+## Local grading results
+
+Kit `grade-local --driver process` on the practice trials: move
+generation validated against the env's legal-move oracle on 526+
+positions with 0 mismatches; two practice trials gave a mean Elo of
+1199 (1150, then 1248; house depth-8 engine = 1235), with 216–283 s of
+the 360 s thinking budget used. Replays matched byte-for-byte in all
+5 graded trials.
 
 ## How it searches
 
